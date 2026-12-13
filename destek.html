@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Müezzin Amca: Namaz Vakti – Destek</title>
+<meta name="description" content="Müezzin Amca uygulaması için destek ve iletişim.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    --zemin: #F7F1E3; --kart: #FFFBF2; --yuzey: #EFE5CF;
+    --ana: #1F5135; --ana-ust: #FFFBF2; --vurgu: #C49A2A;
+    --yazi: #2B2418; --yazi2: #6B5F4B; --cizgi: #E2D5B8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --zemin: #0E1A2B; --kart: #16263D; --yuzey: #1E3250;
+      --ana: #D9B65A; --ana-ust: #0E1A2B; --vurgu: #D9B65A;
+      --yazi: #F3EBD8; --yazi2: #A7B2C3; --cizgi: #263C5E;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--zemin); color: var(--yazi);
+    font-family: Nunito, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px; line-height: 1.65;
+  }
+  .ust { background: var(--ana); color: var(--ana-ust); padding: 14px 20px; }
+  .ust nav { max-width: 760px; margin: 0 auto; display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+  .ust a { color: var(--ana-ust); text-decoration: none; font-weight: 600; opacity: .9; }
+  .ust a:hover, .ust a[aria-current] { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+  .ust .marka { margin-right: auto; font-weight: 800; opacity: 1; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 20px 48px; }
+  h1 { color: var(--ana); font-size: 1.9em; line-height: 1.25; margin: .2em 0 .3em; }
+  h2 {
+    color: var(--ana); font-size: 1.2em; margin: 1.8em 0 .5em; padding-bottom: .3em;
+    border-bottom: 2px solid var(--cizgi);
+  }
+  h3 { color: var(--ana); font-size: 1.05em; margin: 0 0 .3em; }
+  a { color: var(--ana); }
+  ul { padding-left: 1.3em; }
+  li { margin: .3em 0; }
+  .soluk { color: var(--yazi2); font-size: .92em; }
+  .kart {
+    background: var(--kart); border: 1px solid var(--cizgi); border-radius: 18px;
+    padding: 18px 20px; margin: 14px 0;
+  }
+  .kahraman { text-align: center; padding: 18px 0 8px; }
+  .kahraman img { width: 120px; height: 120px; border-radius: 28px; box-shadow: 0 6px 24px rgba(0,0,0,.15); }
+  .kahraman p { font-size: 1.1em; color: var(--yazi2); max-width: 560px; margin: .4em auto 0; }
+  .kemer {
+    height: 10px; margin: 26px auto; max-width: 220px;
+    background: radial-gradient(circle at 50% 100%, transparent 9px, var(--vurgu) 10px, var(--vurgu) 11px, transparent 12px) 0 0 / 24px 12px repeat-x;
+    opacity: .7;
+  }
+  .izgara { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .izgara .kart { margin: 0; }
+  .izgara .kart p { margin: 0; color: var(--yazi2); font-size: .95em; }
+  .dugmeler { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 20px 0 4px; }
+  .dugme {
+    display: inline-block; background: var(--ana); color: var(--ana-ust); text-decoration: none;
+    padding: 12px 22px; border-radius: 999px; font-weight: 700;
+  }
+  .dugme.ikincil { background: var(--yuzey); color: var(--yazi); }
+  .not { border-left: 4px solid var(--vurgu); }
+  footer { border-top: 1px solid var(--cizgi); margin-top: 40px; padding-top: 16px; text-align: center; }
+  footer a { margin: 0 8px; }
+</style>
+</head>
+<body>
+<header class="ust"><nav>
+  <a class="marka" href="index.html">Müezzin Amca</a>
+  <a href="index.html">Ana sayfa</a>
+  <a href="destek.html" aria-current="page">Destek</a>
+  <a href="gizlilik-politikasi.html">Gizlilik</a>
+</nav></header>
+<main>
+<h1>Destek</h1>
+<p>Namaz vakitleri, Kur'an, zikir, dua ve dini bilgiler için sade bir Türkçe uygulama. İnternetsiz de çalışır. Namaz vakitleri, ezan bildirimi, Kur'an-ı Kerîm, kıble pusulası, zikirmatik, dualar, namaz kılmayı öğrenme, kaza takibi, kütüphane ve dini günler tek uygulamada.</p>
+<div class="kart not">
+  <h3>Bize yaz</h3>
+  <p>Soru, sorun ya da önerilerin için: <a href="mailto:yasinmarmaraa@gmail.com">yasinmarmaraa@gmail.com</a></p>
+  <p class="soluk">Yazarken telefonunun modelini ve sorunu kısaca anlatırsan daha hızlı yardımcı olabiliriz.</p>
+</div>
+<h2>Sık sorulanlar</h2>
+<div class="kart"><h3>Namaz vakitleri yanlış görünüyor.</h3><p>Ayarlar → Konum bölümünden bulunduğun il ve ilçenin doğru seçildiğine bak. Vakitler Diyanet hesaplama yöntemiyle telefonda hesaplanır; telefonunun saati ve saat dilimi otomatik olmalıdır.</p></div>
+<div class="kart"><h3>Ezan bildirimleri gelmiyor.</h3><p>Telefonunun ayarlarında Müezzin Amca için bildirim izninin açık olduğuna bak. Android'de pil tasarrufu uygulamayı durdurabilir; uygulamayı pil kısıtlamasından çıkar. Bildirimler, uygulamayı her açtığında yeniden planlanır.</p></div>
+<div class="kart"><h3>Kıble pusulası doğru göstermiyor.</h3><p>Telefonunu mıknatıs ve metal eşyalardan uzak tut, havada 8 çizerek pusulayı ayarla. Konum izni verirsen gerçek kuzey kullanılır ve sonuç daha doğru olur.</p></div>
+<div class="kart"><h3>Kur'an açılmıyor ya da ses çalmıyor.</h3><p>Kur'an metni ilk açılışta bir kez internetten indirilir; sonra internetsiz okunur. Sesli dinleme için internet gerekir.</p></div>
+<div class="kart"><h3>Reklam onayımı nasıl değiştiririm?</h3><p>Onay gereken ülkelerde Ayarlar → Reklam gizlilik seçenekleri satırından değiştirebilirsin. iPhone'da takip iznini Ayarlar → Gizlilik ve Güvenlik → Takip bölümünden kapatabilirsin.</p></div>
+<div class="kart"><h3>Verilerimi nasıl silerim?</h3><p>Bütün bilgilerin yalnız telefonundadır. Ayarlar → Verileri Sıfırla ekranından ya da uygulamayı silerek silebilirsin. Hesap olmadığı için bizde silinecek bir verin yoktur.</p></div>
+<div class="kart"><h3>Karakteri görmek istemiyorum.</h3><p>Ayarlar → &quot;Karakteri gizle&quot; ile Müezzin Amca'nın çizimlerini ve konuşma balonlarını kapatabilirsin; uygulama aynen çalışır.</p></div>
+<h2>Dini içerik</h2>
+<p>Namaz bilgileri Hanefî mezhebine göredir. Meal Diyanet İşleri Başkanlığı mealidir; vakitler Diyanet hesaplama yöntemiyle hesaplanır. Bazı açıklama bölümleri henüz bir hocaya kontrol ettirilmemiştir; uygulamada bu bölümlerde uyarı görünür. Bir hata görürsen lütfen yaz.</p>
+<footer class="soluk">
+  <p>© 2026 Yasin MARMARA · <a href="destek.html">Destek</a> · <a href="gizlilik-politikasi.html">Gizlilik Politikası</a></p>
+  <p>Müezzin Amca bağımsız bir uygulamadır; Diyanet İşleri Başkanlığı ile resmî bir bağlantısı yoktur. Diyanet, vakit hesabında, meal ve dini günler takviminde kaynak olarak kullanılmıştır.</p>
+</footer>
+</main>
+</body>
+</html>

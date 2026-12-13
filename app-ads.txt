@@ -1,0 +1,2 @@
+# app-ads.txt – AdMob yayıncı kimliğin gelince bu satırın yerine AdMob'un verdiği satır yazılacak.
+# Örnek biçim: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

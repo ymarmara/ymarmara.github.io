@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Müezzin Amca: Namaz Vakti – Gizlilik Politikası</title>
+<meta name="description" content="Müezzin Amca uygulamasının gizlilik politikası.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    --zemin: #F7F1E3; --kart: #FFFBF2; --yuzey: #EFE5CF;
+    --ana: #1F5135; --ana-ust: #FFFBF2; --vurgu: #C49A2A;
+    --yazi: #2B2418; --yazi2: #6B5F4B; --cizgi: #E2D5B8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --zemin: #0E1A2B; --kart: #16263D; --yuzey: #1E3250;
+      --ana: #D9B65A; --ana-ust: #0E1A2B; --vurgu: #D9B65A;
+      --yazi: #F3EBD8; --yazi2: #A7B2C3; --cizgi: #263C5E;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--zemin); color: var(--yazi);
+    font-family: Nunito, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px; line-height: 1.65;
+  }
+  .ust { background: var(--ana); color: var(--ana-ust); padding: 14px 20px; }
+  .ust nav { max-width: 760px; margin: 0 auto; display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+  .ust a { color: var(--ana-ust); text-decoration: none; font-weight: 600; opacity: .9; }
+  .ust a:hover, .ust a[aria-current] { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+  .ust .marka { margin-right: auto; font-weight: 800; opacity: 1; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 20px 48px; }
+  h1 { color: var(--ana); font-size: 1.9em; line-height: 1.25; margin: .2em 0 .3em; }
+  h2 {
+    color: var(--ana); font-size: 1.2em; margin: 1.8em 0 .5em; padding-bottom: .3em;
+    border-bottom: 2px solid var(--cizgi);
+  }
+  h3 { color: var(--ana); font-size: 1.05em; margin: 0 0 .3em; }
+  a { color: var(--ana); }
+  ul { padding-left: 1.3em; }
+  li { margin: .3em 0; }
+  .soluk { color: var(--yazi2); font-size: .92em; }
+  .kart {
+    background: var(--kart); border: 1px solid var(--cizgi); border-radius: 18px;
+    padding: 18px 20px; margin: 14px 0;
+  }
+  .kahraman { text-align: center; padding: 18px 0 8px; }
+  .kahraman img { width: 120px; height: 120px; border-radius: 28px; box-shadow: 0 6px 24px rgba(0,0,0,.15); }
+  .kahraman p { font-size: 1.1em; color: var(--yazi2); max-width: 560px; margin: .4em auto 0; }
+  .kemer {
+    height: 10px; margin: 26px auto; max-width: 220px;
+    background: radial-gradient(circle at 50% 100%, transparent 9px, var(--vurgu) 10px, var(--vurgu) 11px, transparent 12px) 0 0 / 24px 12px repeat-x;
+    opacity: .7;
+  }
+  .izgara { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .izgara .kart { margin: 0; }
+  .izgara .kart p { margin: 0; color: var(--yazi2); font-size: .95em; }
+  .dugmeler { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 20px 0 4px; }
+  .dugme {
+    display: inline-block; background: var(--ana); color: var(--ana-ust); text-decoration: none;
+    padding: 12px 22px; border-radius: 999px; font-weight: 700;
+  }
+  .dugme.ikincil { background: var(--yuzey); color: var(--yazi); }
+  .not { border-left: 4px solid var(--vurgu); }
+  footer { border-top: 1px solid var(--cizgi); margin-top: 40px; padding-top: 16px; text-align: center; }
+  footer a { margin: 0 8px; }
+</style>
+</head>
+<body>
+<header class="ust"><nav>
+  <a class="marka" href="index.html">Müezzin Amca</a>
+  <a href="index.html">Ana sayfa</a>
+  <a href="destek.html">Destek</a>
+  <a href="gizlilik-politikasi.html" aria-current="page">Gizlilik</a>
+</nav></header>
+<main>
+<h1>Gizlilik Politikası</h1>
+<p class="soluk">Müezzin Amca: Namaz Vakti · Son güncelleme: 13 Aralık 2026</p>
+<div class="kart not"><p>Müezzin Amca'da hesap açılmaz, giriş yapılmaz. Bilgilerin telefonunda kalır; uygulamanın kendine ait bir sunucusu yoktur, senin hakkında hiçbir bilgi bize gönderilmez. Kişisel verilerin satılmaz.</p></div>
+<h2>Konum</h2>
+<p>Konum yalnız namaz vakitlerini ve kıble yönünü hesaplamak için kullanılır. Hesap telefonunda yapılır.</p>
+<p>Konum izni verirsen telefonunun konumu, sen istediğinde alınır. Bulunduğun il ve ilçenin adını yazabilmek için koordinatlar telefonun kendi adres servisine (iPhone'da Apple, Android'de Google) sorulur.</p>
+<p>İzin vermek zorunda değilsin: il ve ilçeyi listeden de seçebilirsin. Seçtiğin konum yalnız telefonunda saklanır.</p>
+<h2>Telefonunda saklananlar</h2>
+<p>Ayarların, Kur'an'da kaldığın yer, yer imlerin, zikir sayıların, kaza takibin ve favorilerin yalnız telefonunda saklanır.</p>
+<p>Bunları Ayarlar → Verileri sıfırla ekranından ya da uygulamayı silerek silebilirsin.</p>
+<h2>İnternet bağlantıları</h2>
+<p>Uygulama internetsiz çalışır; yalnız şu durumlarda internete bağlanır:</p>
+<ul><li>Kur'an metni, okunuşu ve meali ilk açılışta bir kez api.alquran.cloud adresinden indirilir.</li><li>Kur'an dinlerken ses, cdn.islamic.network adresinden çalınır.</li><li>Namaz Kıl'daki Kur'an okumaları ilk seferde everyayah.com adresinden indirilir.</li></ul>
+<p>Bu bağlantılarda yalnız istenen dosya ve her internet bağlantısında olan teknik bilgiler (ör. IP adresi) gider; adın, konumun ya da uygulamadaki bilgilerin gönderilmez.</p>
+<h2>Bildirimler ve pusula</h2>
+<p>Ezan ve hatırlatma bildirimleri telefonunda önceden planlanır; bir sunucudan gönderilmez.</p>
+<p>Kıble pusulası telefonunun yön algılayıcısını kullanır; bu bilgi telefondan çıkmaz.</p>
+<h2>Reklamlar</h2>
+<p>Uygulamanın ücretsiz kalabilmesi için bazı ekranların altında Google AdMob reklamları gösterilir. Kur'an ekranlarında, zikirmatikte, tesbihatta ve namaz kıldırıcıda reklam yoktur.</p>
+<p>&quot;Müezzin Amca'ya Destek Ol&quot; düğmesine basarsan, isteğinle bir video reklam gösterilir. Bu tamamen isteğe bağlıdır.</p>
+<p>Reklam göstermek, reklamları ölçmek ve sahtekârlığı önlemek için Google; cihazının reklam kimliğini, IP adresini (ve ondan çıkarılan yaklaşık konumu), reklamlarla etkileşimini ve uygulamanın çökme/performans bilgilerini toplayabilir. Bu bilgileri uygulama değil Google toplar; telefonundaki konumun (GPS) Google'a verilmez.</p>
+<p>Avrupa gibi yasal onay gereken yerlerde, uygulama ilk açıldığında Google'ın onay ekranı çıkar. Verdiğin onayı Ayarlar → Reklam gizlilik seçenekleri'nden değiştirebilirsin.</p>
+<p>iPhone'da reklamlar için seni takip etme izni ayrıca sorulur; izin vermezsen kişiselleştirilmemiş reklam gösterilir. Telefonunun ayarlarından reklam kimliğini sıfırlayabilir ya da kişiselleştirilmiş reklamları kapatabilirsin.</p>
+<p>Google'ın bu bilgileri nasıl kullandığı: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
+<h2>Kişisel verilerin</h2>
+<p>Kişisel verilerin satılmaz, kiralanmaz ve uygulama tarafından kimseyle paylaşılmaz. Reklamlar için Google'ın topladığı bilgiler yukarıda yazılıdır.</p>
+<p>Uygulama çocuklara yönelik değildir; genel kullanıcılar içindir.</p>
+<h2>Değişiklikler</h2>
+<p>Bu metin değişirse yeni hali uygulamada yayımlanır ve üstteki tarih güncellenir.</p>
+<h2>İletişim</h2>
+<p>Gizlilikle ilgili her sorunu <a href="mailto:yasinmarmaraa@gmail.com">yasinmarmaraa@gmail.com</a> adresine yazabilirsin.</p>
+<footer class="soluk">
+  <p>© 2026 Yasin MARMARA · <a href="destek.html">Destek</a> · <a href="gizlilik-politikasi.html">Gizlilik Politikası</a></p>
+  <p>Müezzin Amca bağımsız bir uygulamadır; Diyanet İşleri Başkanlığı ile resmî bir bağlantısı yoktur. Diyanet, vakit hesabında, meal ve dini günler takviminde kaynak olarak kullanılmıştır.</p>
+</footer>
+</main>
+</body>
+</html>
